@@ -53,4 +53,28 @@ function multipleErrorTypes(name, age) {
     console.log(error.message);
   } 
 
+  function toUpperCase(str) {
+    return str.toUpperCase();
+  }
+  console.log(toUpperCase("zaeem"));
+
+  function toLowerCase(str) {
+    return str.toLowerCase();
+  }
+  console.log(toLowerCase("ZAEEM"));
+
+  function countLetters(str) {
+    return str.length;
+  }
+  console.log(countLetters("ZaeemDollie"));
+
+  function reverseString(str) {
+    return str.split("").reverse().join("");
+  }
+  console.log(reverseString("Zaeem"));
+
+  let fruits = ["apple", "banana", "cherry", "date", "elderberry"]; 
+
+  
+  console.log(fruits);
   
