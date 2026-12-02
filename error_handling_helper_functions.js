@@ -75,6 +75,10 @@ function multipleErrorTypes(name, age) {
 
   let fruits = ["apple", "banana", "cherry", "date", "elderberry"]; 
 
-  
+  fruits.push("pineapple");
+  fruits.shift();
+  fruits.unshift("grape");
+
   console.log(fruits);
+
   
